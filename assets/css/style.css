@@ -127,8 +127,8 @@ p { margin: 0; }
   background: #08161f; color: var(--accent); border: 1px solid rgba(45, 212, 191, .45);
   box-shadow: inset 0 0 8px rgba(45, 212, 191, .15);
 }
-/* «م ص» بالخط الكوفي المربّع: مربعات مضيئة متل البلاط الشرقي */
-.brand-mark .kufi { width: 26px; height: auto; display: block; filter: drop-shadow(0 0 2px rgba(45, 212, 191, .85)) drop-shadow(0 0 6px rgba(45, 212, 191, .35)); }
+/* مونوغرام «MS» واقف فوق طبقات GIS */
+.brand-mark .logo-ms { width: 34px; height: 34px; display: block; filter: drop-shadow(0 0 3px rgba(45, 212, 191, .35)); }
 .brand-mark::before {
   content: ""; position: absolute; inset: -6px; z-index: -1; border-radius: 16px;
   background: radial-gradient(circle, rgba(45, 212, 191, .32), transparent 70%);
