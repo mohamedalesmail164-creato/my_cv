@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+
+Sitemap: https://mohamedalesmail164-creato.github.io/my_cv/sitemap.xml

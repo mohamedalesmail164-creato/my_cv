@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 · الصفحة غير موجودة · Page not found</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a1220">
+<link rel="icon" href="/my_cv/favicon.svg" type="image/svg+xml">
+<style>
+  :root { --bg: #0a1220; --card: #0f1b2e; --line: rgba(148, 180, 220, .16); --text: #e6eef8; --muted: #8ea3bd; --accent: #2dd4bf; --amber: #f5b85b; }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body { background: var(--bg); color: var(--text); font-family: "Segoe UI", Tahoma, system-ui, sans-serif; display: grid; place-items: center; padding: 24px; overflow: hidden; }
+  svg.bg { position: fixed; inset: 0; width: 100%; height: 100%; opacity: .5; pointer-events: none; }
+  svg.bg path { fill: none; stroke: rgba(45, 212, 191, .14); stroke-width: 1; }
+  svg.bg path.major { stroke: rgba(45, 212, 191, .3); }
+  main { position: relative; text-align: center; max-width: 520px; }
+  .mark { width: 64px; height: 64px; margin: 0 auto 22px; border-radius: 18px; display: grid; place-items: center; font-weight: 900; font-size: 1.4rem;
+    color: var(--accent); background: rgba(45, 212, 191, .1); border: 1px solid rgba(45, 212, 191, .35); box-shadow: 0 0 24px rgba(45, 212, 191, .25); }
+  .mark i { font-style: normal; color: var(--amber); }
+  .code { font-size: clamp(4rem, 16vw, 7rem); font-weight: 900; line-height: 1; letter-spacing: 4px; color: var(--accent); text-shadow: 0 0 30px rgba(45, 212, 191, .35); }
+  h1 { font-size: 1.4rem; margin: 14px 0 6px; }
+  p { color: var(--muted); margin: 0 0 4px; line-height: 1.7; }
+  .en { direction: ltr; }
+  .coords { font-family: Consolas, monospace; font-size: .8rem; color: var(--muted); margin-top: 16px; direction: ltr; }
+  .btns { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 26px; }
+  a.btn { display: inline-block; padding: 11px 22px; border-radius: 999px; text-decoration: none; font-weight: 700; border: 1px solid var(--accent); color: #062420; background: var(--accent); }
+  a.btn.ghost { background: transparent; color: var(--text); border-color: var(--line); }
+  a.btn:hover { box-shadow: 0 10px 30px -10px rgba(45, 212, 191, .8); }
+</style>
+</head>
+<body>
+<svg class="bg" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <path d="M500 350m-60 0a60 45 0 1 0 120 0a60 45 0 1 0-120 0"/>
+  <path d="M500 350m-120 0a120 92 0 1 0 240 0a120 92 0 1 0-240 0"/>
+  <path d="M500 350m-180 0a180 138 0 1 0 360 0a180 138 0 1 0-360 0"/>
+  <path d="M500 350m-240 0a240 185 0 1 0 480 0a240 185 0 1 0-480 0"/>
+  <path class="major" d="M500 350m-300 0a300 232 0 1 0 600 0a300 232 0 1 0-600 0"/>
+  <path d="M500 350m-360 0a360 278 0 1 0 720 0a360 278 0 1 0-720 0"/>
+  <path d="M500 350m-420 0a420 325 0 1 0 840 0a420 325 0 1 0-840 0"/>
+</svg>
+<main>
+  <div class="mark" aria-hidden="true">م<i>ص</i></div>
+  <div class="code">404</div>
+  <h1>هذه الطبقة غير موجودة على الخريطة</h1>
+  <p>ربما تغيّر الرابط أو كُتب بشكل خاطئ.</p>
+  <p class="en" lang="en">This layer isn’t on the map. The link may have changed or been mistyped.</p>
+  <div class="coords">EPSG:4326 · 0.0000°E, 0.0000°N · NULL</div>
+  <div class="btns">
+    <a class="btn" href="/my_cv/">العودة للرئيسية</a>
+    <a class="btn ghost" href="/my_cv/?lang=en" lang="en">Back to home</a>
+  </div>
+</main>
+</body>
+</html>

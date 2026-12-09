@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  /* تطبيق اللغة المحفوظة قبل الرسم لتجنّب وميض الاتجاه */
+  (function () { try { var q = /[?&]lang=(en|ar)/.exec(location.search), l = q ? q[1] : localStorage.getItem('siteLang');
+    if (l === 'en') { document.documentElement.lang = 'en'; document.documentElement.dir = 'ltr'; } } catch (e) {} })();
+</script>
+<title>محمد عبدالله صدّور · نظم المعلومات الجغرافية</title>
+<meta name="description" content="محمد عبدالله صدّور — مدرب نظم المعلومات الجغرافية ومطوّر إضافات QGIS. أحوّل البيانات الجغرافية إلى خرائط تفاعلية تدعم اتخاذ القرار.">
+<meta name="author" content="Mohammad Abdullah Saddour">
+<meta name="theme-color" content="#0a1220">
+<link rel="canonical" href="https://mohamedalesmail164-creato.github.io/my_cv/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+<!-- المشاركة على الشبكات الاجتماعية -->
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Mohammad Abdullah Saddour · محمد عبدالله صدّور">
+<meta property="og:title" content="محمد عبدالله صدّور · Mohammad Abdullah Saddour — GIS Trainer &amp; QGIS Plugin Developer">
+<meta property="og:description" content="مدرب نظم المعلومات الجغرافية ومطوّر إضافات QGIS · GIS trainer and QGIS plugin developer turning geospatial data into interactive maps and dashboards.">
+<meta property="og:url" content="https://mohamedalesmail164-creato.github.io/my_cv/">
+<meta property="og:image" content="https://mohamedalesmail164-creato.github.io/my_cv/assets/img/photo.jpg">
+<meta property="og:image:alt" content="Mohammad Abdullah Saddour">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="محمد عبدالله صدّور · Mohammad Abdullah Saddour — GIS Trainer &amp; QGIS Plugin Developer">
+<meta name="twitter:description" content="GIS trainer and QGIS plugin developer turning geospatial data into interactive maps and dashboards.">
+<meta name="twitter:image" content="https://mohamedalesmail164-creato.github.io/my_cv/assets/img/photo.jpg">
+
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/i18n.css">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<!-- ========== شريط التنقل ========== -->
+<header class="nav" id="nav">
+  <a href="#top" class="brand" aria-label="الصفحة الرئيسية" data-i18n-attr="aria-label:nav.home">
+    <span class="brand-mark">م<i>ص</i></span>
+    <span class="brand-name" data-i18n="brand.name">محمد عبدالله صدّور</span>
+  </a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#services" data-i18n="nav.services">ماذا أقدّم</a>
+    <a href="#work" data-i18n="nav.work">أعمالي</a>
+    <a href="#log" data-i18n="nav.log">الإنجازات</a>
+    <a href="#experience" data-i18n="nav.experience">الخبرة</a>
+    <a href="#skills" data-i18n="nav.skills">المهارات</a>
+    <a href="#contact" data-i18n="nav.contact">تواصل</a>
+  </nav>
+  <button type="button" class="lang-btn" id="langBtn" aria-label="Switch to English" data-i18n-attr="aria-label:lang.aria" data-i18n="lang.btn">EN</button>
+  <a class="btn btn-sm btn-primary nav-cta" href="assets/cv/CV-Mohammad-Saddour-ar.pdf" data-href-en="assets/cv/CV-Mohammad-Saddour-en.pdf" download data-i18n="nav.cv">تحميل السيرة</a>
+  <button type="button" class="menu-btn" id="menuBtn" aria-label="القائمة" data-i18n-attr="aria-label:nav.menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+</header>
+
+<main id="top">
+
+<!-- ========== الواجهة ========== -->
+<section class="hero" data-layer="الواجهة" data-layer-en="Home">
+  <svg class="contours" id="contours" aria-hidden="true"></svg>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow reveal" data-i18n="hero.eyebrow"><span class="dot"></span> متاح للتدريب والمشاريع</p>
+      <h1 class="reveal" data-i18n="hero.h1">محمد عبدالله <span class="hl">صدّور</span></h1>
+      <p class="role reveal" data-i18n="hero.role">مدرب نظم المعلومات الجغرافية · مطوّر إضافات QGIS</p>
+      <p class="lead reveal" data-i18n="hero.lead">أحوّل البيانات الجغرافية المعقدة إلى <b>خرائط تفاعلية</b> و<b>لوحات تحليلية</b> تفهمها العين بسرعة وتدعم اتخاذ القرار.</p>
+      <div class="hero-actions reveal">
+        <a href="#work" class="btn btn-primary" data-i18n="hero.cta">شاهد أعمالي <span class="arr">←</span></a>
+        <a href="assets/cv/CV-Mohammad-Saddour-ar.pdf" data-href-en="assets/cv/CV-Mohammad-Saddour-en.pdf" class="btn btn-ghost" download data-i18n="hero.cv">تحميل السيرة الذاتية</a>
+      </div>
+      <dl class="stats reveal">
+        <div><dt><span class="count" data-to="5">0</span></dt><dd data-i18n="hero.s1">دفعات متدربين</dd></div>
+        <div><dt><span class="count" data-to="22">0</span></dt><dd data-i18n="hero.s2">ورشة تدريبية</dd></div>
+        <div><dt><span class="count" data-to="40">0</span>+</dt><dd data-i18n="hero.s3">إصداراً لإضافاتي</dd></div>
+      </dl>
+    </div>
+    <div class="hero-photo reveal">
+      <div class="photo-frame">
+        <img src="assets/img/photo.jpg" alt="صورة محمد عبدالله صدّور" data-i18n-attr="alt:hero.photo">
+      </div>
+      <div class="chip chip-a">QGIS</div>
+      <div class="chip chip-b">Python</div>
+      <div class="chip chip-c">Leaflet</div>
+      <div class="pin" aria-hidden="true"></div>
+    </div>
+  </div>
+  <a href="#services" class="scroll-hint" aria-label="انزل للأسفل" data-i18n-attr="aria-label:hero.scroll"><span></span></a>
+</section>
+
+<!-- ========== ماذا أقدّم ========== -->
+<section class="section" id="services" data-layer="ماذا أقدّم" data-layer-en="Services">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-num">01</span>
+      <h2 data-i18n="srv.h">ماذا أقدّم</h2>
+      <p data-i18n="srv.p">ثلاثة مجالات أتقنها، وكلها تخدم هدفاً واحداً: بيانات أوضح وقرار أسرع.</p>
+    </div>
+    <div class="services">
+      <article class="service reveal">
+        <div class="s-icon"><svg viewBox="0 0 24 24"><path d="M12 3 2 8l10 5 10-5-10-5Zm-7.5 8.2L2 12.5l10 5 10-5-2.5-1.3L12 15l-7.5-3.8Zm0 4.5L2 17l10 5 10-5-2.5-1.3L12 19.5l-7.5-3.8Z"/></svg></div>
+        <h3 data-i18n="srv.1h">التدريب على GIS</h3>
+        <p data-i18n="srv.1p">دورات عملية على QGIS من الصفر حتى إخراج خريطة احترافية، بمناهج كتبتُها بنفسي.</p>
+        <ul><li data-i18n="srv.1a">5 دفعات متدربين</li><li data-i18n="srv.1b">منهاجان تدريبيان</li></ul>
+      </article>
+      <article class="service reveal">
+        <div class="s-icon"><svg viewBox="0 0 24 24"><path d="m8.6 16.6-4.6-4.6 4.6-4.6L7.2 6 1.2 12l6 6 1.4-1.4Zm6.8 0 4.6-4.6-4.6-4.6L16.8 6l6 6-6 6-1.4-1.4Z"/></svg></div>
+        <h3 data-i18n="srv.2h">برمجة إضافات QGIS</h3>
+        <p data-i18n="srv.2p">أدوات بلغتَي Python وJavaScript تختصر ساعات العمل وتحوّل الطبقات إلى خرائط ويب تفاعلية.</p>
+        <ul><li>PyQGIS · Leaflet · CesiumJS</li><li data-i18n="srv.2b">تعمل دون إنترنت</li></ul>
+      </article>
+      <article class="service reveal">
+        <div class="s-icon"><svg viewBox="0 0 24 24"><path d="M4 20V10h3v10H4Zm6.5 0V4h3v16h-3ZM17 20v-7h3v7h-3Z"/></svg></div>
+        <h3 data-i18n="srv.3h">البيانات واللوحات التحليلية</h3>
+        <p data-i18n="srv.3p">إدارة قواعد البيانات وبناء لوحات تكشف جودة البيانات والأداء بنظرة واحدة.</p>
+        <ul><li data-i18n="srv.3a">لوحات تفاعلية وتقارير</li><li>PostgreSQL · PostGIS</li></ul>
+      </article>
+      <article class="service reveal">
+        <div class="s-icon"><svg viewBox="0 0 24 24"><path d="M20.7 3.3a2.4 2.4 0 0 0-3.4 0L9.6 11l3.4 3.4 7.7-7.7a2.4 2.4 0 0 0 0-3.4ZM8.2 12.6c-2.4 0-4 1.6-4 3.8 0 1.6-.9 2.4-2.2 2.8 1.2 1.3 3 1.9 4.7 1.9 3 0 5.1-2.1 5.1-4.6l-3.6-3.9Z"/></svg></div>
+        <h3 data-i18n="srv.4h">المواقع والهوية البصرية</h3>
+        <p data-i18n="srv.4p">مواقع إلكترونية حديثة وتفاعلية، وسير ذاتية وهويات بصرية متكاملة تعكس الشخصية وتُقرأ من النظرة الأولى.</p>
+        <ul><li data-i18n="srv.4a">مواقع متجاوبة وتفاعلية</li><li data-i18n="srv.4b">سير ذاتية · شعار · دليل هوية</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== أعمالي ========== -->
+<section class="section section-alt" id="work" data-layer="أعمالي" data-layer-en="My work">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-num">02</span>
+      <h2 data-i18n="work.h">أعمالي</h2>
+      <p data-i18n="work.p">اضغط على أي عمل لترى فائدته وطريقة عمله بعرض تفاعلي مختصر.</p>
+    </div>
+    <div class="notice reveal">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3Zm-1 14-4-4 1.4-1.4L11 13.2l4.6-4.6L17 10l-6 6Z"/></svg>
+      <span data-i18n="work.notice">كل البيانات في العروض <b>توضيحية وغير حقيقية</b>، ويمكن شرح الأداة بالتفصيل عند الطلب.</span>
+    </div>
+    <div class="filters reveal" id="workFilters" role="group" aria-label="Filter">
+      <button type="button" class="active" aria-pressed="true" data-f="all" data-i18n="work.f.all">الكل</button>
+      <button type="button" aria-pressed="false" data-f="dev" data-i18n="work.f.dev">برمجة</button>
+      <button type="button" aria-pressed="false" data-f="data" data-i18n="work.f.data">بيانات ولوحات</button>
+      <button type="button" aria-pressed="false" data-f="maps" data-i18n="work.f.maps">خرائط</button>
+      <button type="button" aria-pressed="false" data-f="training" data-i18n="work.f.training">تدريب</button>
+      <button type="button" aria-pressed="false" data-f="design" data-i18n="work.f.design">تصميم</button>
+    </div>
+    <div class="works" id="works"></div>
+  </div>
+</section>
+
+<!-- ========== سجل الإنجازات ========== -->
+<section class="section" id="log" data-layer="سجل الإنجازات" data-layer-en="Achievements">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-num">03</span>
+      <h2 data-i18n="log.h">سجل الإنجازات</h2>
+      <p data-i18n="log.p">ما أنجزته شهراً بعد شهر، من الأحدث إلى الأقدم.</p>
+    </div>
+    <div class="log-filters reveal" id="logFilters" role="group"></div>
+    <div class="log" id="logList"></div>
+  </div>
+</section>
+
+<!-- ========== الخبرة ========== -->
+<section class="section section-alt" id="experience" data-layer="الخبرة" data-layer-en="Experience">
+  <div class="container narrow">
+    <div class="sec-head reveal">
+      <span class="sec-num">04</span>
+      <h2 data-i18n="exp.h">الخبرة العملية</h2>
+      <p data-i18n="exp.p">المسار المهني باختصار، والتفاصيل عند الضغط.</p>
+    </div>
+
+    <ol class="timeline">
+      <li class="t-item current reveal">
+        <div class="t-date" data-i18n="exp.1d">2025 — الآن</div>
+        <div class="t-card">
+          <span class="badge" data-i18n="exp.1b">الوظيفة الحالية</span>
+          <h3 data-i18n="exp.1h">مسؤول مكتب إدارة قواعد البيانات</h3>
+          <p class="t-org" data-i18n="exp.1o">جهة حكومية · الدعم الفني والتحليل</p>
+          <ul>
+            <li data-i18n="exp.1l1">الإشراف على المكتب وتنظيم سير العمل.</li>
+            <li data-i18n="exp.1l2">إدارة البيانات وضمان دقتها وتحديثها المستمر.</li>
+            <li data-i18n="exp.1l3">تجهيز البيانات والتقارير لدعم اتخاذ القرار.</li>
+          </ul>
+        </div>
+      </li>
+      <li class="t-item reveal">
+        <div class="t-date">2025 — 2026</div>
+        <div class="t-card">
+          <h3 data-i18n="exp.2h">مدرب نظم المعلومات الجغرافية والبرامج المكتبية</h3>
+          <p class="t-org" data-i18n="exp.gis">قسم نظم المعلومات الجغرافية</p>
+          <ul>
+            <li data-i18n="exp.2l1">تدريب <b>5 دفعات</b> على QGIS وExcel وWord، وتخريج <b>دورتين</b> في التقارير التفاعلية.</li>
+            <li data-i18n="exp.2l2">إعداد المحتوى التدريبي والتمارين وتقييم المشاريع العملية.</li>
+          </ul>
+        </div>
+      </li>
+      <li class="t-item reveal">
+        <div class="t-date">2026</div>
+        <div class="t-card">
+          <h3 data-i18n="exp.3h">تطوير إضافات QGIS وتطبيقات البيانات المكانية</h3>
+          <p class="t-org" data-i18n="exp.gis">قسم نظم المعلومات الجغرافية</p>
+          <ul>
+            <li data-i18n="exp.3l1">مصدّر الخرائط التفاعلية بنسختين (مميزة وLite) عبر أكثر من 40 إصداراً: 2D و3D، تقارير وفيديو إنفوغرافي، وتشفير.</li>
+            <li data-i18n="exp.3l2">أدوات التحرير الذكية، وتطبيق Field Studio اللمسي للعروض التقديمية.</li>
+            <li data-i18n="exp.3l3">نظام تحليل الطلبات (React · TypeScript)، ونظام تتبع لحظي (FastAPI · PostGIS).</li>
+          </ul>
+        </div>
+      </li>
+      <li class="t-item reveal">
+        <div class="t-date" data-i18n="exp.4d">2019 — الآن</div>
+        <div class="t-card">
+          <h3 data-i18n="exp.4h">تصميم وتطوير المواقع والهويات البصرية</h3>
+          <p class="t-org" data-i18n="exp.4o">عمل حر · أفراد وشركات ومكاتب تجارية وخدمية</p>
+          <ul>
+            <li data-i18n="exp.4l0">تصميم وتطوير مواقع إلكترونية حديثة وتفاعلية متجاوبة مع كل الشاشات: مواقع شخصية وتعريفية للشركات ولوحات بيانات، بأداء سريع وتجربة استخدام واضحة.</li>
+            <li data-i18n="exp.4l1">تصميم سير ذاتية احترافية بتسلسل بصري واضح يبرز نقاط القوة، بنسختين عربية وإنجليزية جاهزتين للطباعة والإرسال.</li>
+            <li data-i18n="exp.4l2">صناعة هويات بصرية متكاملة للشركات والمكاتب التجارية والخدمية: الشعار، الألوان، الخطوط، والقرطاسية.</li>
+            <li data-i18n="exp.4l3">إعداد دليل استخدام الهوية لضمان ظهور العلامة بشكل موحّد في المطبوعات والمنصات الرقمية.</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+
+    <details class="older reveal">
+      <summary data-i18n="exp.older">خبرات سابقة <span>(2013 — 2020)</span></summary>
+      <ol class="timeline compact">
+        <li class="t-item"><div class="t-date">2020</div><div class="t-card"><h3 data-i18n="exp.o1h">نمذجة البيانات لمكافحة فيروس كورونا</h3><p class="t-org" data-i18n="exp.o1o">منظمة مهارات · مستقل · 6 أشهر</p></div></li>
+        <li class="t-item"><div class="t-date">2019</div><div class="t-card"><h3 data-i18n="exp.o2h">تجهيز البيانات لنماذج الذكاء الاصطناعي</h3><p class="t-org" data-i18n="exp.o2o">منظمة سبل · 4 أشهر</p></div></li>
+        <li class="t-item"><div class="t-date">2018</div><div class="t-card"><h3 data-i18n="exp.o3h">مسؤول لجنة المشتريات العامة</h3><p class="t-org" data-i18n="exp.o3o">جمعية خير ونقاء · سنة</p></div></li>
+        <li class="t-item"><div class="t-date">2014</div><div class="t-card"><h3 data-i18n="exp.o4h">عضو عام</h3><p class="t-org" data-i18n="exp.o4o">فريق شباب التغيير</p></div></li>
+        <li class="t-item"><div class="t-date">2013</div><div class="t-card"><h3 data-i18n="exp.o5h">مساعد لوجستي</h3><p class="t-org" data-i18n="exp.o5o">منظمة أطباء بلا حدود · 6 أشهر</p></div></li>
+      </ol>
+    </details>
+  </div>
+</section>
+
+<!-- ========== المهارات ========== -->
+<section class="section" id="skills" data-layer="المهارات" data-layer-en="Skills">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-num">05</span>
+      <h2 data-i18n="sk.h">المهارات</h2>
+      <p data-i18n="sk.p">الأدوات التي أعمل بها يومياً، مجمّعة حسب الاستخدام.</p>
+    </div>
+    <div class="skill-groups">
+      <div class="skill-group reveal">
+        <h3><i class="sg-dot" style="--c:#2dd4bf"></i><span data-i18n="sk.g1">الخرائط والتحليل المكاني</span></h3>
+        <div class="tags">
+          <span class="tag strong" data-i18n="sk.qgis">QGIS متقدم</span><span class="tag strong" data-i18n="sk.spatial">التحليل المكاني</span><span class="tag strong" data-i18n="sk.dist">خرائط الانتشار</span><span class="tag" data-i18n="sk.digit">الرقمنة والتحرير</span><span class="tag">Georeferencing</span><span class="tag" data-i18n="sk.crs">أنظمة الإحداثيات</span><span class="tag">Print Layout</span><span class="tag">Raster / Vector</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <h3><i class="sg-dot" style="--c:#60a5fa"></i><span data-i18n="sk.g2">البرمجة والتطوير</span></h3>
+        <div class="tags">
+          <span class="tag strong">PyQGIS</span><span class="tag strong">JavaScript</span><span class="tag strong">Leaflet</span><span class="tag strong">Python</span><span class="tag strong" data-i18n="sk.web">تطوير المواقع الحديثة</span><span class="tag" data-i18n="sk.ux">تجربة المستخدم UX</span><span class="tag" data-i18n="sk.resp">تصميم متجاوب</span><span class="tag">React · TypeScript</span><span class="tag">FastAPI</span><span class="tag">Electron</span><span class="tag">PyQt · Qt6</span><span class="tag">CesiumJS · Three.js</span><span class="tag">Turf.js</span><span class="tag">HTML · CSS</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <h3><i class="sg-dot" style="--c:#f5b85b"></i><span data-i18n="sk.g3">البيانات وقواعد البيانات</span></h3>
+        <div class="tags">
+          <span class="tag strong" data-i18n="sk.db">إدارة قواعد البيانات</span><span class="tag strong" data-i18n="sk.viz">تحليل البيانات وتصويرها</span><span class="tag">PostgreSQL · PostGIS</span><span class="tag">Power BI</span><span class="tag">SQLite · MBTiles</span><span class="tag" data-i18n="sk.aes">تشفير AES-GCM</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <h3><i class="sg-dot" style="--c:#c084fc"></i><span data-i18n="sk.g4">التصميم والتدريب</span></h3>
+        <div class="tags">
+          <span class="tag strong" data-i18n="sk.present">العرض والتقديم</span><span class="tag strong" data-i18n="sk.curr">كتابة المناهج</span><span class="tag strong" data-i18n="sk.ident">تصميم الهويات البصرية</span><span class="tag strong" data-i18n="sk.cvd">تصميم السير الذاتية</span><span class="tag" data-i18n="sk.guide">دليل الهوية</span><span class="tag">Excel · Word · PowerPoint</span><span class="tag">Photoshop</span><span class="tag">Illustrator</span><span class="tag">Premiere</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="mini-grid">
+      <div class="mini reveal">
+        <h3 data-i18n="sk.edu">التعليم</h3>
+        <p class="mini-title" data-i18n="sk.eduT">إجازة في الهندسة المعلوماتية</p>
+        <p class="muted" data-i18n="sk.eduS">جامعة إدلب · السنة الرابعة (قيد الدراسة)</p>
+      </div>
+      <div class="mini reveal">
+        <h3 data-i18n="sk.lang">اللغات</h3>
+        <div class="lang"><span data-i18n="sk.ar">العربية</span><span class="muted" data-i18n="sk.arL">اللغة الأم</span></div>
+        <div class="lang"><span data-i18n="sk.en">الإنجليزية</span><span class="muted" data-i18n="sk.enL">جيد جداً · تقنية</span></div>
+      </div>
+      <div class="mini reveal">
+        <h3 data-i18n="sk.soft">المهارات الشخصية</h3>
+        <p class="small" data-i18n="sk.softT">العرض والتقديم وإدارة القاعات · تبسيط المفاهيم التقنية · كتابة المناهج · إعداد الأبحاث العلمية · القيادة والعمل ضمن فريق</p>
+      </div>
+    </div>
+
+    <h3 class="certs-title reveal" data-i18n="sk.certs">الشهادات والدورات</h3>
+    <div class="certs">
+      <div class="cert reveal"><span class="cert-y">2019</span><div><b data-i18n="c.1">الإسعاف الطارئ لحالات الحرب</b><small data-i18n="c.1o">منظمة أورانج</small></div></div>
+      <div class="cert reveal"><span class="cert-y">2018</span><div><b class="ltr">Adobe Illustrator · Premiere</b><small data-i18n="c.2o">مركز الشهيد عبد الباسط ساروت</small></div></div>
+      <div class="cert reveal"><span class="cert-y">2017</span><div><b class="ltr">Adobe Photoshop</b><small data-i18n="c.pro">مركز التدريب الاحترافي</small></div></div>
+      <div class="cert reveal"><span class="cert-y">2016</span><div><b class="ltr">Microsoft Excel · PowerPoint · Word</b><small data-i18n="c.pro">مركز التدريب الاحترافي</small></div></div>
+      <div class="cert reveal"><span class="cert-y">2014</span><div><b data-i18n="c.5">التمريض</b><small data-i18n="c.5o">رابطة شباب التغيير ورابطة المرأة العربية</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== عني ========== -->
+<section class="section section-alt about" data-layer="عني" data-layer-en="About">
+  <div class="container narrow">
+    <blockquote class="quote reveal" data-i18n="ab.quote">
+      «أفضل ما في عملي أن أرى متدرباً يتقن أداة لم يكن يعرفها.»
+    </blockquote>
+    <p class="about-text reveal" data-i18n="ab.text">أحب تحويل البيانات المعقدة إلى خرائط تفهمها العين بسرعة. أجد في الشطرنج وحل الألغاز متعة تشبه تحليل البيانات: البحث عن النمط والتفكير بخطوات مسبقة. التدريب عندي علاقة إنسانية قبل أن يكون نقلاً للمعلومات.</p>
+    <div class="interests reveal">
+      <span data-i18n="ab.i1">♟ الشطرنج</span><span data-i18n="ab.i2">🧩 الألغاز العلمية</span><span data-i18n="ab.i3">📚 القراءة</span><span data-i18n="ab.i4">⚽ كرة القدم</span><span data-i18n="ab.i5">🤝 العمل التطوعي</span><span data-i18n="ab.i6">🌿 الطبيعة</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========== تواصل ========== -->
+<section class="section contact" id="contact" data-layer="تواصل" data-layer-en="Contact">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sec-num">06</span>
+      <h2 data-i18n="ct.h">لنعمل معاً</h2>
+      <p data-i18n="ct.p">اكتب رسالتك هنا وأرسلها على واتساب أو بالإيميل بضغطة واحدة، وسأرد سريعاً.</p>
+    </div>
+
+    <div class="contact-wrap">
+      <!-- نموذج الرسالة -->
+      <form class="msg-form reveal" id="msgForm" novalidate>
+        <fieldset class="f-topics">
+          <legend class="f-label" data-i18n="ct.about">بخصوص</legend>
+          <div class="topics" id="topics">
+            <button type="button" class="active" aria-pressed="true" data-t="دورة تدريبية" data-t-en="Training course" data-i18n="ct.t1">🎓 دورة تدريبية</button>
+            <button type="button" aria-pressed="false" data-t="مشروع أو أداة" data-t-en="Project or tool" data-i18n="ct.t2">🧩 مشروع أو أداة</button>
+            <button type="button" aria-pressed="false" data-t="فرصة عمل" data-t-en="Job opportunity" data-i18n="ct.t3">💼 فرصة عمل</button>
+            <button type="button" aria-pressed="false" data-t="استفسار" data-t-en="Inquiry" data-i18n="ct.t4">💬 استفسار</button>
+          </div>
+        </fieldset>
+        <label class="f-label" for="mName" data-i18n="ct.name">اسمك</label>
+        <input id="mName" name="name" autocomplete="name" placeholder="مثال: أحمد" data-i18n-attr="placeholder:ct.namePh">
+        <label class="f-label" for="mText" data-i18n="ct.msg">رسالتك *</label>
+        <textarea id="mText" name="text" rows="4" placeholder="اكتب باختصار ما تحتاجه…" data-i18n-attr="placeholder:ct.msgPh" aria-describedby="mErr" aria-invalid="false"></textarea>
+        <p class="f-err" id="mErr" role="alert" hidden data-i18n="ct.err">اكتب رسالتك أولاً 🙂</p>
+        <div class="send-row">
+          <button type="submit" class="btn btn-wa" data-via="wa">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg>
+            <span data-i18n="ct.wa">أرسل عبر واتساب</span>
+          </button>
+          <button type="submit" class="btn btn-ghost" data-via="mail">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg>
+            <span data-i18n="ct.mail">أرسل بالإيميل</span>
+          </button>
+        </div>
+      </form>
+
+      <!-- التواصل المباشر وتحميل السيرة -->
+      <div class="contact-side reveal">
+        <div class="cv-box">
+          <div class="cv-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Zm-1 7V3.5L18.5 9H13ZM8 13h8v2H8v-2Zm0 4h8v2H8v-2Z"/></svg></div>
+          <h3 data-i18n="ct.cvH">السيرة الذاتية</h3>
+          <p data-i18n="ct.cvP">ملف PDF مختصر بالخبرات والمهارات والتعليم فقط، جاهز للطباعة أو الإرفاق بطلب توظيف.</p>
+          <div class="cv-btns" id="cvBtns">
+            <a class="btn btn-primary btn-sm" data-cv="ar" href="assets/cv/CV-Mohammad-Saddour-ar.pdf" download="السيرة-الذاتية-محمد-صدور.pdf" data-i18n="ct.cvAr">⬇ عربي</a>
+            <a class="btn btn-ghost btn-sm" data-cv="en" href="assets/cv/CV-Mohammad-Saddour-en.pdf" download="CV-Mohammad-Saddour-EN.pdf">⬇ English</a>
+          </div>
+        </div>
+        <a class="direct" href="https://wa.me/963968621228" target="_blank" rel="noopener">
+          <span class="d-ic wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg></span>
+          <span><b data-i18n="ct.waD">واتساب مباشر</b><small class="ltr">+963 968 621 228</small></span>
+        </a>
+        <a class="direct" href="mailto:saddoursyr@gmail.com">
+          <span class="d-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg></span>
+          <span><b data-i18n="ct.mailD">البريد الإلكتروني</b><small class="ltr">saddoursyr@gmail.com</small></span>
+        </a>
+        <p class="loc" data-i18n="ct.loc">📍 سوريا</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- زر واتساب العائم -->
+<a class="wa-float" id="waFloat" href="https://wa.me/963968621228" target="_blank" rel="noopener" aria-label="راسلني على واتساب" data-i18n-attr="aria-label:wa.aria">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg>
+  <span data-i18n="wa.float">راسلني</span>
+</a>
+
+<footer class="footer">
+  <span>© <span id="yr"></span> <span data-i18n="ft.name">محمد عبدالله صدّور</span></span>
+  <span class="muted" data-i18n="ft.note">صُمّم كخريطة: كل قسم طبقة.</span>
+</footer>
+
+<!-- شريط الحالة على طريقة QGIS -->
+<div class="statusbar" aria-hidden="true">
+  <span><i data-i18n="sb.layer">الطبقة</i> <b id="sbLayer">الواجهة</b></span>
+  <span class="sb-coords"><i data-i18n="sb.coords">الإحداثيات</i> <b class="ltr" id="sbCoords">X 0.0 · Y 0.0</b></span>
+  <span class="sb-hide"><i data-i18n="sb.scale">المقياس</i> <b class="ltr" id="sbScale">1:25,000</b></span>
+  <span class="sb-hide"><b class="ltr">Local Grid</b></span>
+</div>
+
+<!-- نافذة تفاصيل العمل -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button type="button" class="modal-close" data-close aria-label="إغلاق" data-i18n-attr="aria-label:modal.close">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="assets/data/content.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/demos.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
