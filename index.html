@@ -7,6 +7,8 @@
   /* تطبيق اللغة المحفوظة قبل الرسم لتجنّب وميض الاتجاه */
   (function () { try { var q = /[?&]lang=(en|ar)/.exec(location.search), l = q ? q[1] : localStorage.getItem('siteLang');
     if (l === 'en') { document.documentElement.lang = 'en'; document.documentElement.dir = 'ltr'; } } catch (e) {} })();
+  /* الوضع النهاري/الليلي المحفوظ */
+  (function () { try { if (localStorage.getItem('siteTheme') === 'light') document.documentElement.setAttribute('data-theme', 'light'); } catch (e) {} })();
 </script>
 <title>محمد عبدالله صدّور · نظم المعلومات الجغرافية</title>
 <meta name="description" content="محمد عبدالله صدّور — مدرب نظم المعلومات الجغرافية ومطوّر إضافات QGIS. أحوّل البيانات الجغرافية إلى خرائط تفاعلية تدعم اتخاذ القرار.">
@@ -32,6 +34,7 @@
 
 <link rel="stylesheet" href="assets/css/style.css">
 <link rel="stylesheet" href="assets/css/i18n.css">
+<link rel="stylesheet" href="assets/css/theme.css">
 </head>
 <body>
 
@@ -51,6 +54,7 @@
     <a href="#skills" data-i18n="nav.skills">المهارات</a>
     <a href="#contact" data-i18n="nav.contact">تواصل</a>
   </nav>
+  <button type="button" class="theme-btn" id="themeBtn" aria-label="التبديل إلى الوضع النهاري" aria-pressed="false"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg></button>
   <button type="button" class="lang-btn" id="langBtn" aria-label="Switch to English" data-i18n-attr="aria-label:lang.aria" data-i18n="lang.btn">EN</button>
   <a class="btn btn-sm btn-primary nav-cta" href="assets/cv/CV-Mohammad-Saddour-ar.pdf" data-href-en="assets/cv/CV-Mohammad-Saddour-en.pdf" download data-i18n="nav.cv">تحميل السيرة</a>
   <button type="button" class="menu-btn" id="menuBtn" aria-label="القائمة" data-i18n-attr="aria-label:nav.menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
@@ -207,6 +211,7 @@
             <li data-i18n="exp.3l1">مصدّر الخرائط التفاعلية بنسختين (مميزة وLite) عبر أكثر من 40 إصداراً: 2D و3D، تقارير وفيديو إنفوغرافي، وتشفير.</li>
             <li data-i18n="exp.3l2">أدوات التحرير الذكية، وتطبيق Field Studio اللمسي للعروض التقديمية.</li>
             <li data-i18n="exp.3l3">نظام تحليل الطلبات (React · TypeScript)، ونظام تتبع لحظي (FastAPI · PostGIS).</li>
+            <li data-i18n="exp.3l4">توظيف أدوات الذكاء الاصطناعي في تسريع البرمجة ومراجعة الكود وكتابة التوثيق والمحتوى التدريبي.</li>
           </ul>
         </div>
       </li>
@@ -269,6 +274,12 @@
         <h3><i class="sg-dot" style="--c:#c084fc"></i><span data-i18n="sk.g4">التصميم والتدريب</span></h3>
         <div class="tags">
           <span class="tag strong" data-i18n="sk.present">العرض والتقديم</span><span class="tag strong" data-i18n="sk.curr">كتابة المناهج</span><span class="tag strong" data-i18n="sk.ident">تصميم الهويات البصرية</span><span class="tag strong" data-i18n="sk.cvd">تصميم السير الذاتية</span><span class="tag" data-i18n="sk.guide">دليل الهوية</span><span class="tag">Excel · Word · PowerPoint</span><span class="tag">Photoshop</span><span class="tag">Illustrator</span><span class="tag">Premiere</span>
+        </div>
+      </div>
+      <div class="skill-group reveal" style="grid-column: 1 / -1">
+        <h3><i class="sg-dot" style="--c:#f472b6"></i><span data-i18n="sk.g5">أدوات الذكاء الاصطناعي</span></h3>
+        <div class="tags">
+          <span class="tag strong" data-i18n="sk.ai1">البرمجة بمساعدة الذكاء الاصطناعي</span><span class="tag strong" data-i18n="sk.ai2">هندسة الأوامر Prompt Engineering</span><span class="tag strong" data-i18n="sk.ai3">تجهيز بيانات نماذج الذكاء الاصطناعي</span><span class="tag">Claude · Claude Code</span><span class="tag">ChatGPT</span><span class="tag">Gemini</span><span class="tag">GitHub Copilot</span><span class="tag" data-i18n="sk.ai4">أتمتة المهام وتحليل المستندات</span><span class="tag" data-i18n="sk.ai5">توليد الصور والمحتوى المرئي</span>
         </div>
       </div>
     </div>

@@ -334,4 +334,29 @@
   bindCards(document);
   observeReveal(document);
   $('#yr').textContent = new Date().getFullYear();
+
+  /* ---------- الوضع النهاري / الليلي ---------- */
+  const themeBtn = $('#themeBtn');
+  const metaTheme = document.querySelector('meta[name="theme-color"]');
+  const isLight = () => document.documentElement.getAttribute('data-theme') === 'light';
+  const syncThemeBtn = () => {
+    if (!themeBtn) return;
+    const en = document.documentElement.lang === 'en', light = isLight();
+    themeBtn.setAttribute('aria-pressed', String(light));
+    themeBtn.setAttribute('aria-label', light ? (en ? 'Switch to night mode' : 'التبديل إلى الوضع الليلي')
+                                              : (en ? 'Switch to day mode' : 'التبديل إلى الوضع النهاري'));
+    themeBtn.title = themeBtn.getAttribute('aria-label');
+    if (metaTheme) metaTheme.content = light ? '#f6f3ec' : '#0a1220';
+  };
+  if (themeBtn) {
+    themeBtn.addEventListener('click', () => {
+      const root = document.documentElement, light = !isLight();
+      if (!reduce) { root.classList.add('theme-anim'); setTimeout(() => root.classList.remove('theme-anim'), 450); }
+      if (light) root.setAttribute('data-theme', 'light'); else root.removeAttribute('data-theme');
+      try { localStorage.setItem('siteTheme', light ? 'light' : 'dark'); } catch (e) {}
+      syncThemeBtn();
+    });
+    addEventListener('langchange', syncThemeBtn);
+    syncThemeBtn();
+  }
 })();
