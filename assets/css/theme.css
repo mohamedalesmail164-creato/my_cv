@@ -118,3 +118,27 @@ html[data-theme="light"] .watermark { color: #f5b85b; }
 html[data-theme="light"] .brand-mark { --accent: #2dd4bf; }
 /* خانات الكتابة أفتح وأنظف */
 html[data-theme="light"] .msg-form input, html[data-theme="light"] .msg-form textarea { background: #fbf8f1; }
+
+/* ---------- نصوص كانت باهتة بالنهاري ---------- */
+html[data-theme="light"] .notice { color: #7c3a0a; }
+html[data-theme="light"] .notice b, html[data-theme="light"] .notice strong { color: #b23a1f; }
+html[data-theme="light"] .chip-a { color: var(--accent); }
+
+/* ---------- الخبرة والمهارات بالنهاري ---------- */
+html[data-theme="light"] .t-date::before { box-shadow: 0 0 0 3px var(--accent-soft); }
+html[data-theme="light"] .t-item.current .t-date { box-shadow: 0 6px 16px -8px var(--accent); }
+html[data-theme="light"] .older .t-item:nth-child(2) .t-ic { color: #7c3aed; }
+html[data-theme="light"] .older .t-item:nth-child(4) .t-ic { color: #2563eb; }
+html[data-theme="light"] .older .t-item:nth-child(5) .t-ic { color: #db2777; }
+html[data-theme="light"] .skill-group .tag.strong {
+  color: color-mix(in srgb, var(--c) 55%, #0b1a2a);
+  background: color-mix(in srgb, var(--c) 14%, #ffffff);
+  border-color: color-mix(in srgb, var(--c) 45%, transparent);
+}
+html[data-theme="light"] .mini-grid .mini {
+  background: linear-gradient(160deg, color-mix(in srgb, var(--c) 14%, #ffffff), var(--card) 65%);
+  border-color: color-mix(in srgb, var(--c) 50%, transparent);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--c) 12%, transparent) inset, 0 12px 28px -16px color-mix(in srgb, var(--c) 80%, transparent);
+}
+html[data-theme="light"] .mini-grid .mini h3 { color: color-mix(in srgb, var(--c) 60%, #0b1a2a); }
+html[data-theme="light"] .mini-grid .mini h3 svg { filter: none; }
