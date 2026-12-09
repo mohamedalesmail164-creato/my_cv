@@ -168,7 +168,9 @@ p { margin: 0; }
 .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 0 rgba(45, 212, 191, .6); animation: ping 2.4s infinite; }
 @keyframes ping { 70% { box-shadow: 0 0 0 8px rgba(45, 212, 191, 0); } 100% { box-shadow: 0 0 0 0 rgba(45, 212, 191, 0); } }
 .hero h1 { font-size: clamp(2.3rem, 5.6vw, 4.4rem); font-weight: 900; margin: 22px 0 8px; letter-spacing: -.5px; }
-.hl { background: linear-gradient(120deg, var(--accent), #7dd3fc); -webkit-background-clip: text; background-clip: text; color: transparent; }
+/* التدرّج يُقصّ على حدود الصندوق، فنوسّعه لتظهر الشدّة فوق وذيل الراء تحت كاملين */
+.hl { background: linear-gradient(120deg, var(--accent), #7dd3fc); -webkit-background-clip: text; background-clip: text; color: transparent;
+  display: inline-block; padding: .22em .08em .3em; margin: -.22em -.08em -.3em; line-height: 1.25; }
 .role { font-size: clamp(1.1rem, 2.2vw, 1.4rem); color: var(--text-2); font-weight: 500; }
 .lead { margin-top: 18px; font-size: 1.12rem; color: var(--muted); max-width: 34em; }
 .lead b { color: var(--text); }
