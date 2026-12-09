@@ -704,17 +704,17 @@ html[dir="rtl"] .t-date::after { background: linear-gradient(270deg, var(--accen
 @keyframes geoSpin { to { transform: rotate(360deg); } }
 
 .hero-notes { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
-.hn { --o: .2; position: absolute; color: var(--accent); opacity: var(--o); white-space: nowrap;
+.hn { --o: .1; position: absolute; color: var(--accent); opacity: var(--o); white-space: nowrap;
   font: italic 400 15px/1 "Cambria Math", "STIX Two Math", "Latin Modern Math", "Times New Roman", serif;
   animation: hnBreathe 11s ease-in-out infinite; animation-delay: var(--d); }
 .hn sub, .hn sup { font-size: .68em; }
-.hn.big { --o: .075; font-size: var(--s); font-style: normal; color: var(--text); }
+.hn.big { --o: .04; font-size: var(--s); font-style: normal; color: var(--text); }
 .hn:nth-child(3n) { color: var(--amber); }
 @keyframes hnBreathe { 0%, 100% { opacity: calc(var(--o) * .55); } 50% { opacity: var(--o); } }
-html[data-theme="light"] .hn { --o: .26; }
-html[data-theme="light"] .hn.big { --o: .08; }
+html[data-theme="light"] .hn { --o: .13; }
+html[data-theme="light"] .hn.big { --o: .045; }
 html[data-theme="light"] .au.a1 { opacity: .16; }
-.hero-geo { opacity: .55; }
+.hero-geo { opacity: .32; }
 
 @media (max-width: 820px) {
   .hn.m-hide { display: none; }
